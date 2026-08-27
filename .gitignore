@@ -1,0 +1,30 @@
+# Compiled binaries
+mcp-get
+mcp-get.exe
+/bin/
+/dist/
+
+# Test binary output
+*.test
+
+# Coverage reports
+*.out
+coverage.txt
+
+# Go workspace files
+go.work
+go.work.sum
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
