@@ -170,9 +170,3 @@ There are three great ways to help:
 MIT © 2026 [m-usmanashraf](https://github.com/m-usmanashraf)
 
 ---
-
-<div align="center">
-
-**If `mcp-get` saved you time, please ⭐ the repo — it's the biggest thing you can do to support the project.**
-
-</div>
